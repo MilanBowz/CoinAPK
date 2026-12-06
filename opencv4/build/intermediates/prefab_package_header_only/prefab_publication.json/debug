@@ -1,0 +1,17 @@
+{
+  "installationFolder": "/run/media/user/Data/CoinAPK/opencv4/build/intermediates/prefab_package/debug/prefab",
+  "gradlePath": ":opencv4",
+  "packageInfo": {
+    "packageName": "opencv4",
+    "packageSchemaVersion": 2,
+    "packageDependencies": [],
+    "modules": [
+      {
+        "moduleName": "opencv_jni_shared",
+        "moduleHeaders": "/run/media/user/Data/CoinAPK/opencv4/native/jni/include",
+        "moduleExportLibraries": [],
+        "abis": []
+      }
+    ]
+  }
+}

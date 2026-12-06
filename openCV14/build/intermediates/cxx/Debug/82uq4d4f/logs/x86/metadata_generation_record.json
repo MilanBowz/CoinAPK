@@ -1,0 +1,17 @@
+[
+{
+  "message": "Start JSON generation. Platform version: 21 min SDK version: x86",
+  "file": "/run/media/user/Data/CoinAPK/openCV14/libcxx_helper/CMakeLists.txt",
+  "tag": "debug|x86"
+},
+{
+  "message": "JSON \u0027/run/media/user/Data/CoinAPK/openCV14/.cxx/Debug/82uq4d4f/x86/android_gradle_build.json\u0027 was up-to-date",
+  "file": "/run/media/user/Data/CoinAPK/openCV14/libcxx_helper/CMakeLists.txt",
+  "tag": "debug|x86"
+},
+{
+  "message": "JSON generation completed without problems",
+  "file": "/run/media/user/Data/CoinAPK/openCV14/libcxx_helper/CMakeLists.txt",
+  "tag": "debug|x86"
+}
+]

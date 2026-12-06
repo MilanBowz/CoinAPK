@@ -1,0 +1,9 @@
+org.opencv.opencv4-pngs-0 /run/media/user/Data/CoinAPK/opencv4/build/generated/res/pngs/debug
+org.opencv.opencv4-updated_navigation_xml-1 /run/media/user/Data/CoinAPK/opencv4/build/generated/updated_navigation_xml/debug
+org.opencv.opencv4-mergeDebugResources-2 /run/media/user/Data/CoinAPK/opencv4/build/intermediates/incremental/debug/mergeDebugResources/merged.dir
+org.opencv.opencv4-mergeDebugResources-3 /run/media/user/Data/CoinAPK/opencv4/build/intermediates/incremental/debug/mergeDebugResources/stripped.dir
+org.opencv.opencv4-debug-4 /run/media/user/Data/CoinAPK/opencv4/build/intermediates/merged_res/debug/mergeDebugResources
+org.opencv.opencv4-debug-5 /run/media/user/Data/CoinAPK/opencv4/build/intermediates/packaged_res/debug/packageDebugResources
+org.opencv.opencv4-java-6 /run/media/user/Data/CoinAPK/opencv4/java/res
+org.opencv.opencv4-debug-7 /run/media/user/Data/CoinAPK/opencv4/src/debug/res
+gradleHome-0 /home/user/.gradle

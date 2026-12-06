@@ -1,0 +1,2 @@
+ninja: Entering directory `/run/media/user/Data/CoinAPK/openCV14/.cxx/Debug/82uq4d4f/arm64-v8a'
+ninja: no work to do.
