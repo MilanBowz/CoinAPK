@@ -23,6 +23,7 @@ import java.util.concurrent.Executors;
 import java.util.concurrent.Future;
 import java.util.concurrent.atomic.AtomicInteger;
 
+import be.milan.coindetect.helper.CoinColorAnalyzer;
 import be.milan.coindetect.helper.CoinDetector;
 import be.milan.coindetect.helper.RasterCalibration;
 import android.os.SystemClock;
@@ -285,6 +286,7 @@ public class DetectionViewModel extends AndroidViewModel {
                             "Diameter in pixels: %.1f px\n" +
                             "Lokale pixels per mm: %.2f\n" +
                             "Middelpunt: (%.1f, %.1f)\n\n" +
+                            "Kleur (midden → rand): %s\n\n" +
                             "RASTERKALIBRATIE\n\n" +
                             "Rotatie: %.2f graden\n" +
                             "Rasterafstand: %.2f px\n\n" +
@@ -301,6 +303,7 @@ public class DetectionViewModel extends AndroidViewModel {
                     pixelsPerMm,
                     result.centerX,
                     result.centerY,
+                    result.colorDescription != null ? result.colorDescription : "onbekend",
                     rasterResult.rotationAngle,
                     rasterResult.medianSpacing,
                     totalTime,
